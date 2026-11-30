@@ -5,22 +5,22 @@ An end-to-end Smart Factory predictive-maintenance platform combining Remaining 
 ## Project images
 
 ### Architecture
-![Component architecture](00-architecture.png)
+![Component architecture](5-00-architecture.png)
 
 ### Runtime screenshot 1
-![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 1](01-runtime-1.png)
+![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 1](6-01-runtime-1.png)
 
 ### Runtime screenshot 2
-![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 2](02-runtime-2.png)
+![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 2](7-02-runtime-2.png)
 
 ### Runtime screenshot 3
-![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 3](03-runtime-3.png)
+![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 3](8-03-runtime-3.png)
 
 ### Runtime screenshot 4
-![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 4](04-runtime-4.png)
+![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 4](9-04-runtime-4.png)
 
 ### Runtime screenshot 5
-![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 5](05-runtime-5.png)
+![Federated Digital Twin — Smart Factory Predictive Maintenance Platform runtime screenshot 5](10-05-runtime-5.png)
 
 Source project: [Artifactly](https://artifactly.kalpitlabs.com/projects/federated-digital-twin-smart-factory)
 
